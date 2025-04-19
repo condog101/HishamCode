@@ -1,0 +1,15 @@
+{
+  "originHash" : "3fa631926d1a4b2f8d7a3018efa4b7fa2e257487f86fcaaede3f6ebf4414d04f",
+  "pins" : [
+    {
+      "identity" : "meshcraftkit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/mim-ortho-avp/MeshcraftKit",
+      "state" : {
+        "branch" : "connorDev",
+        "revision" : "25edec03fd83f671fde6524b90117171409f8a09"
+      }
+    }
+  ],
+  "version" : 3
+}

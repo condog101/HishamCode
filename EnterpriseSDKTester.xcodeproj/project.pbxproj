@@ -9,6 +9,8 @@
 /* Begin PBXBuildFile section */
 		D522024B2D79C6FD004B6351 /* RealityKitContent in Frameworks */ = {isa = PBXBuildFile; productRef = D522024A2D79C6FD004B6351 /* RealityKitContent */; };
 		D55C83542DB3EC0F00214C25 /* opencv2.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D55C83532DB3EC0C00214C25 /* opencv2.xcframework */; };
+		D55C83592DB3ED5200214C25 /* MeshcraftKit in Frameworks */ = {isa = PBXBuildFile; productRef = D55C83582DB3ED5200214C25 /* MeshcraftKit */; };
+		D55C835D2DB3F2DE00214C25 /* simplified_m_spine.obj in Resources */ = {isa = PBXBuildFile; fileRef = D55C835C2DB3F2DE00214C25 /* simplified_m_spine.obj */; };
 		D5F591F82D7C8FDF0068602A /* OpenCVWrapper.mm in Sources */ = {isa = PBXBuildFile; fileRef = D5F591F72D7C8FDF0068602A /* OpenCVWrapper.mm */; };
 /* End PBXBuildFile section */
 
@@ -16,6 +18,7 @@
 		D52202452D79C6FD004B6351 /* EnterpriseSDKTester.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = EnterpriseSDKTester.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D52202492D79C6FD004B6351 /* RealityKitContent */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = RealityKitContent; sourceTree = "<group>"; };
 		D55C83532DB3EC0C00214C25 /* opencv2.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = opencv2.xcframework; path = Frameworks/opencv2.xcframework; sourceTree = "<group>"; };
+		D55C835C2DB3F2DE00214C25 /* simplified_m_spine.obj */ = {isa = PBXFileReference; lastKnownFileType = text; path = simplified_m_spine.obj; sourceTree = "<group>"; };
 		D5F591F52D7C8FDF0068602A /* EnterpriseSDKTester-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "EnterpriseSDKTester-Bridging-Header.h"; sourceTree = "<group>"; };
 		D5F591F62D7C8FDF0068602A /* OpenCVWrapper.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = OpenCVWrapper.h; sourceTree = "<group>"; };
 		D5F591F72D7C8FDF0068602A /* OpenCVWrapper.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = OpenCVWrapper.mm; sourceTree = "<group>"; };
@@ -49,6 +52,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				D522024B2D79C6FD004B6351 /* RealityKitContent in Frameworks */,
+				D55C83592DB3ED5200214C25 /* MeshcraftKit in Frameworks */,
 				D55C83542DB3EC0F00214C25 /* opencv2.xcframework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -67,6 +71,7 @@
 				D5F591F02D7C8E980068602A /* Frameworks */,
 				D52202462D79C6FD004B6351 /* Products */,
 				D5F591F52D7C8FDF0068602A /* EnterpriseSDKTester-Bridging-Header.h */,
+				D55C835C2DB3F2DE00214C25 /* simplified_m_spine.obj */,
 			);
 			sourceTree = "<group>";
 		};
@@ -115,6 +120,7 @@
 			name = EnterpriseSDKTester;
 			packageProductDependencies = (
 				D522024A2D79C6FD004B6351 /* RealityKitContent */,
+				D55C83582DB3ED5200214C25 /* MeshcraftKit */,
 			);
 			productName = EnterpriseSDKTester;
 			productReference = D52202452D79C6FD004B6351 /* EnterpriseSDKTester.app */;
@@ -145,6 +151,9 @@
 			);
 			mainGroup = D522023C2D79C6FD004B6351;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				D55C83572DB3ED5200214C25 /* XCRemoteSwiftPackageReference "MeshcraftKit" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = D52202462D79C6FD004B6351 /* Products */;
 			projectDirPath = "";
@@ -160,6 +169,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D55C835D2DB3F2DE00214C25 /* simplified_m_spine.obj in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -206,6 +216,7 @@
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 7;
+				XROS_DEPLOYMENT_TARGET = 2.2;
 			};
 			name = Debug;
 		};
@@ -237,6 +248,7 @@
 				SWIFT_OBJC_BRIDGING_HEADER = "EnterpriseSDKTester-Bridging-Header.h";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 7;
+				XROS_DEPLOYMENT_TARGET = 2.2;
 			};
 			name = Release;
 		};
@@ -382,10 +394,26 @@
 		};
 /* End XCConfigurationList section */
 
+/* Begin XCRemoteSwiftPackageReference section */
+		D55C83572DB3ED5200214C25 /* XCRemoteSwiftPackageReference "MeshcraftKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/mim-ortho-avp/MeshcraftKit";
+			requirement = {
+				branch = connorDev;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
 /* Begin XCSwiftPackageProductDependency section */
 		D522024A2D79C6FD004B6351 /* RealityKitContent */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = RealityKitContent;
+		};
+		D55C83582DB3ED5200214C25 /* MeshcraftKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D55C83572DB3ED5200214C25 /* XCRemoteSwiftPackageReference "MeshcraftKit" */;
+			productName = MeshcraftKit;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
