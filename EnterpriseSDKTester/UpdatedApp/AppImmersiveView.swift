@@ -7,13 +7,9 @@
 import SwiftUI
 import RealityKit
 
-
-
 struct AppImmersiveView : View
 {
     @Environment(HeadViewModel.self) var model
-    
-
     
     var body: some View
     {	
@@ -27,6 +23,9 @@ struct AppImmersiveView : View
                     await model.HeadPoseLoop()
                 }
             }
+        }
+        update: { content in
+            
         }
 //        .task {
 //            await model.HeadPoseLoop()

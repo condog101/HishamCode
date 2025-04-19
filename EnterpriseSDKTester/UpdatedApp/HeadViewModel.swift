@@ -6,7 +6,7 @@ import Observation
 @Observable
 @MainActor
 
-class HeadViewModel: ObservableObject {
+public class HeadViewModel: ObservableObject {
 
     private let session = ARKitSession()
     private var pixelBuffer: CVPixelBuffer? = nil
@@ -41,10 +41,7 @@ class HeadViewModel: ObservableObject {
     func GetDeviceAnchor() -> DeviceAnchor? {
         return lastDeviceAnchor
     }
-//    private let imageTrackingProvider = ImageTrackingProvider(
-//        referenceImages: ReferenceImage.loadReferenceImages(inGroupNamed: "Target")
-//    )
-//
+
     private var contentEntity = Entity()
     private var entityMap: [String: Entity] = [:]
     
@@ -91,19 +88,6 @@ class HeadViewModel: ObservableObject {
             #endif
             lastDeviceAnchor = worldTrackingProvider.queryDeviceAnchor(atTimestamp: CACurrentMediaTime())
             
-//            // iterate over the entity map and reposition
-//            if lastDeviceAnchor != nil && lastDeviceAnchor!.isTracked
-//            {
-//                for i in entityList.indices {
-//                    
-//                    var offsetMatrix = matrix_identity_float4x4
-//                    offsetMatrix.columns.3 = SIMD4<Float>(0,0,-0.6,1)
-//                    
-//                    entityList[i].transform = Transform(matrix: (lastDeviceAnchor!.originFromAnchorTransform * offsetMatrix * OriginalEntityList[i].transform.matrix))
-//
-//                }
-//
-//            }
                     
         }
         catch
@@ -165,24 +149,18 @@ class HeadViewModel: ObservableObject {
                         
                         if(detected){
                             print("outMarkerPose LEFT_CAM SWIFT:")
-                            for row in 0..<4 { // Loop through rows
-                                print("[\(poseMatrix[0][row]), \(poseMatrix[1][row]), \(poseMatrix[2][row]), \(poseMatrix[3][row])]")
-                            }
                             
-                            var cv_to_apple = matrix_identity_float4x4
-                            cv_to_apple.columns.1.y = -1
-                            cv_to_apple.columns.2.z = -1
-                            
-                            var worldPose = sample.parameters.extrinsics.inverse * poseMatrix
+//                            for row in 0..<4 { // Loop through rows
+//                                print("[\(poseMatrix[0][row]), \(poseMatrix[1][row]), \(poseMatrix[2][row]), \(poseMatrix[3][row])]")
+//                            }
+
+                            let worldPose = sample.parameters.extrinsics.inverse * poseMatrix
                             print("outMarkerPose InverseExtrinsic POSE SWIFT:")
                            
                             for row in 0..<4 { // Loop through rows
                                 print("[\(worldPose[0][row]), \(worldPose[1][row]), \(worldPose[2][row]), \(worldPose[3][row])]")
                             }
-                            
-                            let debugWorldTransform = self.lastDeviceAnchor!.originFromAnchorTransform
-                           
-                            
+
                             if self.entityMap["aruco"] == nil
                             {
                                 let entity = ModelEntity(mesh: .generateSphere(radius: 0.02))
@@ -217,17 +195,8 @@ class HeadViewModel: ObservableObject {
                             }
                             
                             self.entityMap["aruco"]!.transform = Transform(matrix: (self.lastDeviceAnchor!.originFromAnchorTransform * worldPose))
-                            
-                            //self.entityList[1].transform = Transform(matrix: (self.lastDeviceAnchor!.originFromAnchorTransform * worldPose))
-                            
-                            
+                    
                         }
-//                        let pos_string = sample.parameters.cameraPosition.description
-//                        let intr_string = sample.parameters.intrinsics.debugDescription
-//                        let extr_string = sample.parameters.extrinsics.debugDescription
-//                        
-//                        print(extr_string)
-//                        print(pos_string)
                     }
                     
                 }
@@ -240,50 +209,5 @@ class HeadViewModel: ObservableObject {
             print("Failed to start ARKit tracker \(error.localizedDescription)")
         }
     }
-//
-//    func processImageTrackingUpdates() async {
-//        print("[\(type(of: self))] [\(#function)] called")
-//
-//        for await update in imageTrackingProvider.anchorUpdates {
-//            print("[\(type(of: self))] [\(#function)] anchorUpdates")
-//
-//            updateImage(update.anchor)
-//
-//        }
-//    }
-//
-//    func monitorSessionEvents() async {
-//        for await event in session.events {
-//            switch event {
-//            case .authorizationChanged(type: _, status: let status):
-//                print("Authorization changed to: \(status)")
-//                if status == .denied {
-//                    print("Authorization status: denied")
-//                }
-//            case .dataProviderStateChanged(dataProviders: let providers, newState: let state, error: let error):
-//                print("Data provider changed: \(providers), \(state)")
-//                if let error {
-//                    print("Data provider reached an error state: \(error)")
-//                }
-//            @unknown default:
-//                fatalError("Unhandled new event type \(event)")
-//            }
-//        }
-//    }
-//
-//    // MARK: - Private
-//
-//    private func updateImage(_ anchor: ImageAnchor) {
-//        if entityMap[anchor.id] == nil {
-//            let entity = ModelEntity(mesh: .generateSphere(radius: 0.05))
-//            let material = UnlitMaterial(color: UIColor.blue.withAlphaComponent(0.65))
-//            entity.model?.materials = [material]
-//            entityMap[anchor.id] = entity
-//            contentEntity.addChild(entity)
-//        }
-//
-//        if anchor.isTracked {
-//            entityMap[anchor.id]?.transform = Transform(matrix: anchor.originFromAnchorTransform)
-//        }
-//    }
+
 }

@@ -12,6 +12,8 @@ struct EnterpriseSDKTesterApp: App {
 
     @State private var appModel = AppModel()
     @State private var headAppModel = HeadViewModel()
+    
+    
 
 //    var body: some Scene {
 //        WindowGroup {
@@ -24,6 +26,11 @@ struct EnterpriseSDKTesterApp: App {
 //            EmptyView() // Minimal placeholder; functionality is handled in ContentView
 //        } 
 //    }
+    
+    init() {
+        
+        MarkerTrackingSystem.registerSystem()
+    }
     
     var body: some Scene {
         WindowGroup {
