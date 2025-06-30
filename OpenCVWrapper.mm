@@ -78,7 +78,7 @@ static cv::Mat detectArucoMarkers(const cv::Mat& mat, simd_float3x3 intrinsicMat
     std::vector<std::vector<cv::Point2f>> markerCorners, rejectedCandidates;
     
     cv::aruco::DetectorParameters detectorParams = cv::aruco::DetectorParameters();
-    cv::aruco::Dictionary dictionary = cv::aruco::getPredefinedDictionary(cv::aruco::DICT_ARUCO_ORIGINAL);
+    cv::aruco::Dictionary dictionary = cv::aruco::getPredefinedDictionary(cv::aruco::DICT_6X6_100);
     cv::aruco::ArucoDetector detector(dictionary, detectorParams);
 
     
@@ -89,11 +89,21 @@ static cv::Mat detectArucoMarkers(const cv::Mat& mat, simd_float3x3 intrinsicMat
         cv::cvtColor(output, output, cv::COLOR_RGBA2RGB);
     }
     
+//    // save
+//    {
+//        cv::Mat bgr_mat;
+//        cv::cvtColor(output, bgr_mat, cv::COLOR_RGBA2BGR);
+//        //cv::Mat half_size;
+//        //cv::resize(bgr_mat, half_size, cv::Size(bgr_mat.cols / 2, bgr_mat.rows / 2), 0, 0, cv::INTER_AREA);
+//        saveCVMatToDocs(bgr_mat, true);
+//    }
+    
+    
     cv::Mat gray;
     cv::cvtColor(output, gray, cv::COLOR_RGB2GRAY);
     detector.detectMarkers(gray, markerCorners, markerIds, rejectedCandidates);
     
-    float markerLength = 0.150; // m
+    float markerLength = 0.04; // m
         
     int font = cv::FONT_HERSHEY_SIMPLEX;
     double font_scale = 1.0;
@@ -132,7 +142,7 @@ static cv::Mat detectArucoMarkers(const cv::Mat& mat, simd_float3x3 intrinsicMat
         for (size_t i = 0; i < nMarkers; i++) {
             cv::solvePnP(objPoints, markerCorners.at(i), camMatrix, cv::Mat(), rvecs.at(i), tvecs.at(i));
             
-            if (markerIds[i] != 365) { continue; }
+            if (markerIds[i] != 0) { continue; }
 
             *(detected) = true;
             simd_float4x4 tformMat = matrix_identity_float4x4;

@@ -8,17 +8,31 @@
 
 /* Begin PBXBuildFile section */
 		D522024B2D79C6FD004B6351 /* RealityKitContent in Frameworks */ = {isa = PBXBuildFile; productRef = D522024A2D79C6FD004B6351 /* RealityKitContent */; };
-		D55C83542DB3EC0F00214C25 /* opencv2.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D55C83532DB3EC0C00214C25 /* opencv2.xcframework */; };
+		D544EA532DD3825B008140F4 /* scapulaKlaus.obj in Resources */ = {isa = PBXBuildFile; fileRef = D544EA522DD3825B008140F4 /* scapulaKlaus.obj */; };
+		D557DFDD2DFB196F005EE97F /* shoulder_display_m.obj in Resources */ = {isa = PBXBuildFile; fileRef = D557DFDC2DFB196F005EE97F /* shoulder_display_m.obj */; };
 		D55C83592DB3ED5200214C25 /* MeshcraftKit in Frameworks */ = {isa = PBXBuildFile; productRef = D55C83582DB3ED5200214C25 /* MeshcraftKit */; };
 		D55C835D2DB3F2DE00214C25 /* simplified_m_spine.obj in Resources */ = {isa = PBXBuildFile; fileRef = D55C835C2DB3F2DE00214C25 /* simplified_m_spine.obj */; };
+		D5C2FC362DE7517500584430 /* BoardTracker.mm in Sources */ = {isa = PBXBuildFile; fileRef = D5C2FC352DE7517500584430 /* BoardTracker.mm */; };
+		D5C2FC3C2DE7537000584430 /* opencv2.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D5C2FC3B2DE7537000584430 /* opencv2.xcframework */; };
+		D5C2FC422DE775DA00584430 /* trapezoid_mm.obj in Resources */ = {isa = PBXBuildFile; fileRef = D5C2FC412DE775DA00584430 /* trapezoid_mm.obj */; };
+		D5CB6DBF2E00C297001B04AD /* shoulderScrew.obj in Resources */ = {isa = PBXBuildFile; fileRef = D5CB6DBE2E00C297001B04AD /* shoulderScrew.obj */; };
+		D5E8F4902E0B01DB000BCD72 /* SpineRegModule.mm in Sources */ = {isa = PBXBuildFile; fileRef = D5E8F48F2E0B01DB000BCD72 /* SpineRegModule.mm */; };
 		D5F591F82D7C8FDF0068602A /* OpenCVWrapper.mm in Sources */ = {isa = PBXBuildFile; fileRef = D5F591F72D7C8FDF0068602A /* OpenCVWrapper.mm */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		D52202452D79C6FD004B6351 /* EnterpriseSDKTester.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = EnterpriseSDKTester.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D52202492D79C6FD004B6351 /* RealityKitContent */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = RealityKitContent; sourceTree = "<group>"; };
-		D55C83532DB3EC0C00214C25 /* opencv2.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = opencv2.xcframework; path = Frameworks/opencv2.xcframework; sourceTree = "<group>"; };
+		D544EA522DD3825B008140F4 /* scapulaKlaus.obj */ = {isa = PBXFileReference; lastKnownFileType = text; path = scapulaKlaus.obj; sourceTree = "<group>"; };
+		D557DFDC2DFB196F005EE97F /* shoulder_display_m.obj */ = {isa = PBXFileReference; lastKnownFileType = text; path = shoulder_display_m.obj; sourceTree = "<group>"; };
 		D55C835C2DB3F2DE00214C25 /* simplified_m_spine.obj */ = {isa = PBXFileReference; lastKnownFileType = text; path = simplified_m_spine.obj; sourceTree = "<group>"; };
+		D5C2FC342DE7517500584430 /* BoardTracker.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BoardTracker.h; sourceTree = "<group>"; };
+		D5C2FC352DE7517500584430 /* BoardTracker.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = BoardTracker.mm; sourceTree = "<group>"; };
+		D5C2FC3B2DE7537000584430 /* opencv2.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = opencv2.xcframework; path = ../../cv411/opencv/build_new/opencv2.xcframework; sourceTree = "<group>"; };
+		D5C2FC412DE775DA00584430 /* trapezoid_mm.obj */ = {isa = PBXFileReference; lastKnownFileType = text; path = trapezoid_mm.obj; sourceTree = "<group>"; };
+		D5CB6DBE2E00C297001B04AD /* shoulderScrew.obj */ = {isa = PBXFileReference; lastKnownFileType = text; path = shoulderScrew.obj; sourceTree = "<group>"; };
+		D5E8F48E2E0B01DB000BCD72 /* SpineRegModule.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SpineRegModule.h; sourceTree = "<group>"; };
+		D5E8F48F2E0B01DB000BCD72 /* SpineRegModule.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = SpineRegModule.mm; sourceTree = "<group>"; };
 		D5F591F52D7C8FDF0068602A /* EnterpriseSDKTester-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "EnterpriseSDKTester-Bridging-Header.h"; sourceTree = "<group>"; };
 		D5F591F62D7C8FDF0068602A /* OpenCVWrapper.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = OpenCVWrapper.h; sourceTree = "<group>"; };
 		D5F591F72D7C8FDF0068602A /* OpenCVWrapper.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = OpenCVWrapper.mm; sourceTree = "<group>"; };
@@ -51,9 +65,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D5C2FC3C2DE7537000584430 /* opencv2.xcframework in Frameworks */,
 				D522024B2D79C6FD004B6351 /* RealityKitContent in Frameworks */,
 				D55C83592DB3ED5200214C25 /* MeshcraftKit in Frameworks */,
-				D55C83542DB3EC0F00214C25 /* opencv2.xcframework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -63,6 +77,10 @@
 		D522023C2D79C6FD004B6351 = {
 			isa = PBXGroup;
 			children = (
+				D5E8F48E2E0B01DB000BCD72 /* SpineRegModule.h */,
+				D5E8F48F2E0B01DB000BCD72 /* SpineRegModule.mm */,
+				D5C2FC342DE7517500584430 /* BoardTracker.h */,
+				D5C2FC352DE7517500584430 /* BoardTracker.mm */,
 				D5F591F62D7C8FDF0068602A /* OpenCVWrapper.h */,
 				D5F591F92D7C908D0068602A /* PrefixHeader.pch */,
 				D5F591F72D7C8FDF0068602A /* OpenCVWrapper.mm */,
@@ -72,6 +90,10 @@
 				D52202462D79C6FD004B6351 /* Products */,
 				D5F591F52D7C8FDF0068602A /* EnterpriseSDKTester-Bridging-Header.h */,
 				D55C835C2DB3F2DE00214C25 /* simplified_m_spine.obj */,
+				D544EA522DD3825B008140F4 /* scapulaKlaus.obj */,
+				D5CB6DBE2E00C297001B04AD /* shoulderScrew.obj */,
+				D557DFDC2DFB196F005EE97F /* shoulder_display_m.obj */,
+				D5C2FC412DE775DA00584430 /* trapezoid_mm.obj */,
 			);
 			sourceTree = "<group>";
 		};
@@ -94,7 +116,7 @@
 		D5F591F02D7C8E980068602A /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				D55C83532DB3EC0C00214C25 /* opencv2.xcframework */,
+				D5C2FC3B2DE7537000584430 /* opencv2.xcframework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -170,6 +192,10 @@
 			buildActionMask = 2147483647;
 			files = (
 				D55C835D2DB3F2DE00214C25 /* simplified_m_spine.obj in Resources */,
+				D544EA532DD3825B008140F4 /* scapulaKlaus.obj in Resources */,
+				D5CB6DBF2E00C297001B04AD /* shoulderScrew.obj in Resources */,
+				D5C2FC422DE775DA00584430 /* trapezoid_mm.obj in Resources */,
+				D557DFDD2DFB196F005EE97F /* shoulder_display_m.obj in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -181,6 +207,8 @@
 			buildActionMask = 2147483647;
 			files = (
 				D5F591F82D7C8FDF0068602A /* OpenCVWrapper.mm in Sources */,
+				D5C2FC362DE7517500584430 /* BoardTracker.mm in Sources */,
+				D5E8F4902E0B01DB000BCD72 /* SpineRegModule.mm in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

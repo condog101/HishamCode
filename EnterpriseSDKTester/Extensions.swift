@@ -30,7 +30,6 @@ extension CVPixelBuffer {
         return uiImage
 
     }
-
 }
 
 class Utils

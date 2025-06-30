@@ -24,9 +24,13 @@ struct AppContentView: View {
                     .frame(width: 400, height: 300)
             }
             
-            HStack{
-                StartCameraButton()
-                LaunchImmersiveButton()
+            VStack{
+                HStack{
+                    StartCameraButton()
+                    LaunchImmersiveButton()
+                    
+                }
+                ShowMaterialButton()
             }
             
         }
