@@ -4,6 +4,7 @@
 <dict>
 	<key>NSEnterpriseMCAMUsageDescription</key>
 	<string>Allow main camera access</string>
+	
 	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationPreferredDefaultSceneSessionRole</key>
@@ -20,6 +21,13 @@
 				</dict>
 			</array>
 		</dict>
+		
+		
 	</dict>
+	<key>CFBundleIcons</key>
+<dict>
+    <key>CFBundlePrimaryIcon</key>
+    <string>AppIcon</string>
+</dict>
 </dict>
 </plist>
